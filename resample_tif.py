@@ -12,15 +12,11 @@ def resample_tif(lon_min, lat_max, lon_max, lat_min, res, fname):
     tif = gdal.Open(fname)
     warp = gdal.Warp('', tif, format = 'MEM', dstSRS = 'EPSG:4326',
                      outputBounds = window, xRes = res, yRes = res)
-    
-    print('Dimension:')
-    print('x Dimension:', warp.RasterXSize, ' ', 'y dimension:', warp.RasterYSize, ' ', 'Pixel resolution (°):', warp.GetGeoTransform()[1])
-    print(' ')
 
-    # Save tif as array
+    # Save tif as numpy array
     tif_arr = warp.ReadAsArray()                       # Read tif as numpy array
     tif_arr = np.flipud(tif_arr)                       # Flip data upside-down
-    tif_arr = np.where(tif_arr < 0, np.nan, tif_arr)   # Replace value smaller -10 with NaN
+    tif_arr = np.where(tif_arr < 0, np.nan, tif_arr)   # Replace value smaller than 0 with NaN
     warp = None                                        # Close tif
 
     # Return

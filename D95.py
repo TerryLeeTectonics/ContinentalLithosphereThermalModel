@@ -23,7 +23,7 @@ def read_EQ(fname_EQ_catalog):
 # -- Return standard deviation of resampled D95
 def bootstrap_uncer(n, size_frac, sorted_depth, D95):
     # Calculate uncertainty with bootstrap resampling
-    D_depth_resample = np.zeros((n))                          # Define an empty array with a length of n to store sampled D95
+    D_depth_resample = np.zeros((n))                           # Define an empty array with a length of n to store sampled D95
     resample_n = int(np.round(len(sorted_depth) * size_frac))  # Define the amount of resample for iteration
 
     # Start resampling
