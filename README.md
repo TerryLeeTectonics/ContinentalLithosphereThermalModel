@@ -6,3 +6,4 @@ Here contains the Python function 'ContinentalThermalModel.py', configuration te
 Input temperature proxies for the western US preferred model are also located in the folder 'Temperature_proxies', including earthquake catalog 'EQ_catalog_WUS.csv', surface heat flow (Mordensky et al., 2023) 'heat_flow.tif', crustal thickness (Buehler and Shearer, 2017) 'Moho_depth.tif', and Moho temperature 'Moho_T.tif' and its uncertainty 'Moho_T_Uncer.tif' datasets (Schutt et al., 2018).
 
 Western US earthquake catalog 'EQ_catalog_WUS.csv' for seismogenic thickness calculation can be accessed at our Zenodo repository (https://zenodo.org/records/15390785).
+<img width="1536" height="1013" alt="Figure_block" src="https://github.com/user-attachments/assets/4533ad20-c646-400b-863a-0093c640fb92" />
